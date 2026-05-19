@@ -1,6 +1,6 @@
 # FIREBAL
 
-How to use the web application:
+This repository contains test data and tutorial for testing FIREBAL web application.
 
 ## Input Files
 
