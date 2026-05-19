@@ -1,0 +1,8 @@
+PSF:
+NA: 1.42,
+	
+Algorithm:
+iterations: 2,
+alpha: 0.1,
+delta: 1e-3,
+gamma: 0.0,
