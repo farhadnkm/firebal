@@ -1,6 +1,6 @@
 # FIREBAL
 
-**GPU-accelerated 3D deconvolution, accessible through a browser — no local CUDA setup required.**
+**GPU-accelerated 3D deconvolution, accessible through a browser. No local CUDA setup required.**
 
 [![DOI](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.32667330-blue)](https://doi.org/10.6084/m9.figshare.32667330)
 
@@ -14,7 +14,7 @@ application.
 
 | | |
 |---|---|
-| **Supporting data** | Hosted on Figshare — see [Dataset](#dataset) below |
+| **Supporting data** | Hosted on Figshare - see [Dataset](#dataset) below |
 | **This README** | Tutorial for submitting and retrieving deconvolution jobs through the FIREBAL web app |
 
 ---
@@ -27,7 +27,7 @@ The datasets used to produce the figures in the manuscript are available on Figs
 
 If you use this dataset, please cite it as:
 
-> *[Manuscript citation — to be added]*
+> *[Manuscript citation. To be added]*
 >
 > Supporting dataset: doi:[10.6084/m9.figshare.32667330](https://doi.org/10.6084/m9.figshare.32667330)
 
@@ -35,7 +35,7 @@ If you use this dataset, please cite it as:
 
 ## Web App Tutorial
 
-The FIREBAL web app runs the full GPU deconvolution pipeline on a remote server —
+The FIREBAL web app runs the full GPU deconvolution pipeline on a remote server -
 upload a TIFF, configure a few parameters, and download the deconvolved result.
 Jobs are processed in a queue, so you're free to close the tab and come back later.
 
@@ -70,13 +70,13 @@ If your data uses a non-standard order (e.g. `ZCYX`), enter it explicitly.
 ### 2 · PSF
 
 Skip this tab entirely if you uploaded a PSF file. Otherwise, the server generates
-a theoretical PSF from your optical parameters — and automatically sizes the PSF
+a theoretical PSF from your optical parameters, and automatically sizes the PSF
 grid to match the processing tile, so there's nothing to configure there.
 
 | Field | Notes |
 |---|---|
 | **Modality** | `Widefield` or `Confocal`. |
-| **Voxel size (dZ / dY / dX)** | In µm — should match your image's physical sampling. |
+| **Voxel size (dZ / dY / dX)** | In µm - should match your image's physical sampling. |
 | **Aperture size** *(confocal only)* | Pinhole size in µm. |
 | **Approx. excitation with emission PSF** *(confocal only)* | Check to skip a separate excitation-PSF calculation. Uncheck to specify an excitation wavelength explicitly. |
 | **Emission wavelength, NA, refractive index** | Standard objective/immersion parameters. |
@@ -115,7 +115,7 @@ taken from the PSF voxel-size settings on the PSF tab.
 Click **▶ Submit job**. Your job appears in the **Queue** panel on the left with a
 live progress bar; click its card (or the **Job Detail** tab) to follow the
 processing log in real time. Once the status reads `done`, a **⬇ Download result**
-button appears — both in the queue card and in the Job Detail view.
+button appears - both in the queue card and in the Job Detail view.
 
 ---
 
@@ -127,18 +127,18 @@ button appears — both in the queue card and in the Job Detail view.
 - **Match your PSF voxel size to your image voxel size.** A mismatch will bias the
   effective resolution of the deconvolved result.
 - **Start with a small iteration count** (the default of 2–10) and increase only if
-  the result is still visibly under-deconvolved — too many RL iterations amplifies
+  the result is still visibly under-deconvolved - too many RL iterations amplifies
   noise.
 
 ---
 
 ## License & Citation
 
-This repository is released under `[ADD LICENSE HERE — e.g. MIT / CC-BY-4.0]`.
+This repository is released under `GNU GENERAL PUBLIC LICENSE`.
 
 If you use FIREBAL or the accompanying dataset in your work, please cite the
 manuscript and dataset as described in [Dataset](#dataset) above.
 
 ## Contact
 
-`[ADD CONTACT EMAIL / GITHUB ISSUES LINK HERE]`
+`farhad.niknam@outlook.com`
